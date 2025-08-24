@@ -1,0 +1,41 @@
+body {
+  padding-top: 70px;
+}
+
+#myNavbar {
+  background-color: #ffccdd;
+}
+
+#myNavbar .nav-link,
+#myNavbar .navbar-brand {
+  color: #333;
+}
+
+#myNavbar .nav-link:hover {
+  color: #000;
+}
+
+.portfolio-section {
+  padding: 40px 0;
+  transition: background-color 0.3s ease;
+}
+
+.portfolio-section.bg-image {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.project-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.project-title {
+  cursor: pointer;
+  color: #007bff;
+}
+
+.project-title:hover {
+  text-decoration: underline;
+}
